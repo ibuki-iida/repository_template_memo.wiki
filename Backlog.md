@@ -26,8 +26,7 @@
 ### 2.1 課題作成の手順
 
 - 課題の作成方法は画像を参考にして下さい！
-<img width="900" alt="not image" src="https://user-images.githubusercontent.com/51314950/182512837-5ac738a0-355a-452e-bfaa-a357393e8b48.png">
-
+<img width="900" alt="not image" src="https://github.com/user-attachments/assets/824f76fe-4f80-48f5-8e1a-205bd1b905b9">
 
 
 - 課題に記載する内容については [[課題のテンプレート集]] を参考にして下さい
